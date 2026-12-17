@@ -8,7 +8,7 @@ A ready-to-import n8n workflow that catches an incoming WhatsApp Business API me
 2. **Extract**: an LLM node parses the free-text message into structured fields (name, intent, urgency)
 3. **Dedupe**: checks the CRM for an existing contact by phone number before creating a duplicate
 4. **Push**: creates or updates the CRM record (built for HubSpot; swap the node for Zoho/Salesforce/Pipedrive — the mapping step is the same)
-5. **Alert**: posts a Slack/email notification if the parsed urgency is "high"
+5. **Alert**: posts a Slack notification if the parsed urgency is "high"
 
 ## Why this exists
 
